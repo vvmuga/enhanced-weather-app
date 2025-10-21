@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Enhanced Weather App</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Enhanced Weather App</h1>
+
+      <div class="controls">
+        <input
+          id="cityInput"
+          type="text"
+          placeholder="Enter city (e.g., Nairobi)"
+        />
+        <button id="searchBtn">Search</button>
+        <button id="detectBtn">Detect my location</button>
+      </div>
+
+      <div class="weather-card" id="weatherCard" hidden>
+        <div class="top">
+          <div>
+            <h2 id="cityName">City</h2>
+            <p id="description">Weather</p>
+          </div>
+          <img id="icon" alt="weather icon" />
+        </div>
+
+        <div class="temp-row">
+          <div class="temp">
+            <span id="tempValue">0</span>
+            <span id="tempUnit">°C</span>
+          </div>
+          <div class="controls-2">
+            <button id="toggleUnit">Switch to °F</button>
+          </div>
+        </div>
+
+        <div class="details">
+          <div>Feels like: <span id="feels">0</span>°</div>
+          <div>Humidity: <span id="humidity">0</span>%</div>
+          <div>Wind: <span id="wind">0</span> m/s</div>
+        </div>
+      </div>
+
+      <div id="msg" class="msg"></div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
